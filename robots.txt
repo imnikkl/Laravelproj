@@ -1,0 +1,35 @@
+# Reguli generale pentru motoarele de căutare
+User-agent: *
+Disallow: /admin
+Disallow: /api
+Disallow: /storage
+Disallow: /vendor
+Disallow: /node_modules
+Disallow: /logs
+Disallow: /debugbar
+Disallow: /register
+Disallow: /login
+
+# Blochează fișiere sensibile
+Disallow: /artisan
+Disallow: /.env
+Disallow: /composer.json
+Disallow: /composer.lock
+Disallow: /phpunit.xml
+Disallow: /server.php
+
+# Sitemap
+Sitemap: https://mvp.md/sitemap.xml
+
+# Reguli specifice pentru crawlere
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
